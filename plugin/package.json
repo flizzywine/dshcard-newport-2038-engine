@@ -1,0 +1,17 @@
+{
+  "name": "newport-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2038 新港城（程序引擎版）— 8 大程序子系统 + 可扩展上下文隔离 + 多 NPC 共用 Agent",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["dsh-tavern-plugin"]
+    }
+  }
+}
